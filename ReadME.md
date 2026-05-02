@@ -6,11 +6,16 @@ The purpose of this project is to get familiar with Java syntax and semantics.
 
 I do not think anyone would want to clone and run this locally, But any case you do:
 
+## Perequisites
+- Java SDK
+- Apache Maven
+
 ## Installation
 
 ** Clone repository **
 
 ** Compile the code **
+
 ```bash mvn compile ```
 
 ## Usage 
